@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../BM4.Core/BM4.Core.csproj" />
+  <Project Path="BM4.AdminApp.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nowy Profil",
+    "Projects": [
+      {
+        "Path": "BM4.ClientApp.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\BM4.AdminApp\\BM4.AdminApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
